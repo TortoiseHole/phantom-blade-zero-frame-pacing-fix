@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tortoisehole.github.io/phantom-blade-zero-frame-pacing-fix/sitemap.xml
